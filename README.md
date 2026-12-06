@@ -1,6 +1,6 @@
 # ChipDocs Universal 24-Format ECAD & 3D MCAD Library + CLI
 
-![Parts](https://img.shields.io/badge/Verified_Components-11,178-0284c7?style=flat-square) ![Formats](https://img.shields.io/badge/24_CAD_Formats-ECAD_%2B_3D_MCAD-0f172a?style=flat-square) ![License](https://img.shields.io/badge/License-CERN--OHL--P--2.0-10b981?style=flat-square)
+![Parts](https://img.shields.io/badge/Verified_Components-11,478-0284c7?style=flat-square) ![Formats](https://img.shields.io/badge/24_CAD_Formats-ECAD_%2B_3D_MCAD-0f172a?style=flat-square) ![License](https://img.shields.io/badge/License-CERN--OHL--P--2.0-10b981?style=flat-square)
 
 > One verified open-hardware source for **EVERY major ECAD & 3D MCAD tool** — powered by **[chipdocs.org](https://chipdocs.org)**.
 
@@ -39,7 +39,7 @@ python3 chipdocs_cad_cli.py NRF52840-QIAA-R --format cadstar_cpa,designspark_eil
 - **[IC Equivalents & Drop-In Replacement Finder](https://chipdocs.org/equivalents)** & **[Side-by-Side Pinout Comparator](https://chipdocs.org/compare)**
 - **[PDF Datasheet → Multi-EDA CAD Compiler](https://chipdocs.org/instancad)**
 
-## Featured Multi-EDA Components (46 Flagship Parts)
+## Featured Multi-EDA Components (48 Flagship Parts)
 | Part Number (MPN) | Manufacturer | Package | Pins | Interactive 2D/3D | Direct CAD | Equivalents |
 | :--- | :--- | :--- | :---: | :--- | :---: | :--- |
 | **STM32F103VGT6** | STMicroelectronics | `LQFP-100(14x14)` | 100 | [![STM32F103VGT6](https://chipdocs.org/badge/STM32F103VGT6.svg)](https://chipdocs.org/parts/STM32F103VGT6/ST/view-part) | [3D .STEP](https://chipdocs.org/api/v1/assets/C8305/cleanroom/model.step) | [Drop-In Alts](https://chipdocs.org/equivalents/STM32F103VGT6) |
@@ -73,8 +73,10 @@ python3 chipdocs_cad_cli.py NRF52840-QIAA-R --format cadstar_cpa,designspark_eil
 | **LM2596S-5.0/NOPB** | Texas Instruments | `TO-263-5` | 6 | [![LM2596S-5.0/NOPB](https://chipdocs.org/badge/LM2596S-5.0-NOPB.svg)](https://chipdocs.org/parts/LM2596S-5.0-NOPB/TI/view-part) | [3D .STEP](https://chipdocs.org/api/v1/assets/C116713/cleanroom/model.step) | [Drop-In Alts](https://chipdocs.org/equivalents/LM2596S-5.0-NOPB) |
 | **TPS5430DDAR** | Texas Instruments | `SOIC-8-EP` | 9 | [![TPS5430DDAR](https://chipdocs.org/badge/TPS5430DDAR.svg)](https://chipdocs.org/parts/TPS5430DDAR/TI/view-part) | [3D .STEP](https://chipdocs.org/api/v1/assets/C9864/cleanroom/model.step) | [Drop-In Alts](https://chipdocs.org/equivalents/TPS5430DDAR) |
 | **XL4015E1** | XLSEMI | `TO-263-5` | 6 | [![XL4015E1](https://chipdocs.org/badge/XL4015E1.svg)](https://chipdocs.org/parts/XL4015E1/XLSEMI/view-part) | [3D .STEP](https://chipdocs.org/api/v1/assets/C51661/cleanroom/model.step) | [Drop-In Alts](https://chipdocs.org/equivalents/XL4015E1) |
+| **ATMEGA328P-MMH** | Microchip Technology | `VQFN-28-EP(5x5)` | 29 | [![ATMEGA328P-MMH](https://chipdocs.org/badge/ATMEGA328P-MMH.svg)](https://chipdocs.org/parts/ATMEGA328P-MMH/MICROCHIP/view-part) | [3D .STEP](https://chipdocs.org/api/v1/assets/C783592/cleanroom/model.step) | [Drop-In Alts](https://chipdocs.org/equivalents/ATMEGA328P-MMH) |
 | **ATMEGA328PB-AUR** | Microchip Technology | `TQFP-32(7x7)` | 32 | [![ATMEGA328PB-AUR](https://chipdocs.org/badge/ATMEGA328PB-AUR.svg)](https://chipdocs.org/parts/ATMEGA328PB-AUR/MICROCHIP/view-part) | [3D .STEP](https://chipdocs.org/api/v1/assets/C461612/cleanroom/model.step) | [Drop-In Alts](https://chipdocs.org/equivalents/ATMEGA328PB-AUR) |
 | **ATMEGA328P-AU** | Microchip Technology | `TQFP-32(7x7)` | 32 | [![ATMEGA328P-AU](https://chipdocs.org/badge/ATMEGA328P-AU.svg)](https://chipdocs.org/parts/ATMEGA328P-AU/MICROCHIP/view-part) | [3D .STEP](https://chipdocs.org/api/v1/assets/C14877/cleanroom/model.step) | [Drop-In Alts](https://chipdocs.org/equivalents/ATMEGA328P-AU) |
+| **ATMEGA48PA-AN** | Microchip Technology | `TQFP-32(7x7)` | 32 | [![ATMEGA48PA-AN](https://chipdocs.org/badge/ATMEGA48PA-AN.svg)](https://chipdocs.org/parts/ATMEGA48PA-AN/MICROCHIP/view-part) | [3D .STEP](https://chipdocs.org/api/v1/assets/C1341143/cleanroom/model.step) | [Drop-In Alts](https://chipdocs.org/equivalents/ATMEGA48PA-AN) |
 | **NE555P** | Texas Instruments | `DIP-8` | 8 | [![NE555P](https://chipdocs.org/badge/NE555P.svg)](https://chipdocs.org/parts/NE555P/TI/view-part) | [3D .STEP](https://chipdocs.org/api/v1/assets/C46749/cleanroom/model.step) | [Drop-In Alts](https://chipdocs.org/equivalents/NE555P) |
 | **LM358DR** | Texas Instruments | `SOIC-8` | 8 | [![LM358DR](https://chipdocs.org/badge/LM358DR.svg)](https://chipdocs.org/parts/LM358DR/TI/view-part) | [3D .STEP](https://chipdocs.org/api/v1/assets/C5423/cleanroom/model.step) | [Drop-In Alts](https://chipdocs.org/equivalents/LM358DR) |
 | **SN74HC595DR** | Texas Instruments | `SOIC-16` | 16 | [![SN74HC595DR](https://chipdocs.org/badge/SN74HC595DR.svg)](https://chipdocs.org/parts/SN74HC595DR/TI/view-part) | [3D .STEP](https://chipdocs.org/api/v1/assets/C10092/cleanroom/model.step) | [Drop-In Alts](https://chipdocs.org/equivalents/SN74HC595DR) |
